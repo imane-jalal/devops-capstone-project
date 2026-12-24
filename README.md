@@ -1,6 +1,6 @@
-# Customer Accounts Microservice
+# DevOps Capstone – Customer Accounts Microservice
 
-[![Build Status](https://github.com/imane-jalal/devops-capstone-project/actions/workflows/ci-build.yaml/badge.svg)](https://github.com/imane-jalal/devops-capstone-project/actions/workflows/ci-build.yaml)
+[![Build Status](https://github.com/imane-jalal/devops-capstone-project-ibm/actions/workflows/ci-build.yaml/badge.svg)](https://github.com/imane-jalal/devops-capstone-project-ibm/actions/workflows/ci-build.yaml)
 
 A RESTful microservice for managing customer accounts.
 
